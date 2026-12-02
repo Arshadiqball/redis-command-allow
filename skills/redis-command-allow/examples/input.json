@@ -1,0 +1,13 @@
+{
+  "schema": [
+    "get",
+    "set",
+    "expire",
+    "xadd"
+  ],
+  "used": [
+    "get",
+    "set"
+  ],
+  "query": "get the invoice key then set the lock"
+}
